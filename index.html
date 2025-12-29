@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.3/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="https://unpkg.com/bulma-prefers-dark">
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+    <script>
+        $(document).ready(function () {
+            $(".navbar-burger").click(function () {
+                $(".navbar-burger").toggleClass("is-active");
+                $(".navbar-menu").toggleClass("is-active");
+            });
+            $("#bottom-text").click(function () {
+                $(".modal").toggleClass("is-active");
+            });
+            $(".modal-background").click(function () {
+                $(".modal").toggleClass("is-active");
+            });
+            $(".modal-close").click(function () {
+                $(".modal").toggleClass("is-active");
+            });
+        });
+    </script>
+    <title>gdreqbot</title>
+</head>
+<body>
+    <nav class="navbar is-danger" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+            <a class="navbar-item" href="index.html">
+                <span class="icon">
+                    <i class="fas fa-home"></i>
+                </span>
+                <h6 class="header"><strong>Home</strong></h6>
+            </a>
+
+            <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarBasicExample">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </a>
+        </div>
+    </nav>
+
+    <section class="section">
+        <div class="container">
+            <h1 class="title">gdreqbot is Offline!</h1>
+            <hr>
+            <p class="subtitle">gdreqbot is currently offline. We are working on bringing it back as soon as possible for you. Please be patient.</p>
+            <p>Updates will be given in the official Discord support server:</p>
+            <br>
+            <a href="https://discord.gg/gzeKZJnB2B" class="button" target="_blank">
+                <span class="icon has-text-info">
+                    <i class="fab fa-discord"></i>
+                </span>
+                <span>Discord</span>
+            </a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p style="text-align: center;">© gdreqbot 2025 - All Rights Reserved</p>
+        <p style="text-align: center;"><strong>FALLBACK SITE</strong></p>
+        <br>
+        <p style="text-align: center; font-size: small;">
+            Made by GalaxyVinci05 with <a href="https://bulma.io" target="_blank">Bulma.io</a>
+        </p>
+    </footer>
+
+</body>
+</html>
+
